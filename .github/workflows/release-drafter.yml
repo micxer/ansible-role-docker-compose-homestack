@@ -86,7 +86,7 @@ jobs:
       #   - triggered manually (workflow_dispatch)
       #   - the biweekly schedule fires AND there are unreleased merged PRs
       #   - a significant (non-chore) PR was merged to main
-      - uses: release-drafter/release-drafter@d1a19e60e81a7e650d00a7de9277f87e439117ea # v7
+      - uses: release-drafter/release-drafter@219950ee989b0cc9e6515de35a006bb6686309b7 # v8
         with:
           commitish: main
           publish: ${{ github.event_name == 'workflow_dispatch' || steps.pr-check.outputs.publish == 'true' || steps.schedule-check.outputs.has_changes == 'true' }}
